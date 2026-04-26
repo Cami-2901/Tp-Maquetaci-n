@@ -1,0 +1,585 @@
+/* GLOSARIO:
+    A-> Etiquetas Generales
+
+    B-> HEADER
+    B1-> NAV: menú
+    B2-> Presentación
+
+    C-> MAIN
+    C1-> SECTION:Servicios
+    C2-> SECTION:Reservas
+    C3-> SECTION:Productos
+    C4-> SECTION:Local
+    C5-> SECTION:Trabajos
+    C6-> SECTION:Contacto
+
+    D-> ASIDE:Redes
+
+    E-> ARTICLE:Reseñas
+
+    F->FOOTER
+    F1->DIV:"Coteiner"
+    F2->DIVs:"Copyright"
+*/
+
+
+@import url('https://fonts.googleapis.com/css2?family=Mea+Culpa&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    background-color:whitesmoke;
+}
+/*A*/
+/*Lo que aplica en estas etiquetas (generalizado)*/
+a{
+    color:black
+}
+h2{
+    color:black;
+    font-family: "Mea Culpa", cursive;
+    font-size: 80px;
+    font-weight: 400;
+    text-align: left;
+    margin-bottom: 0%;
+}
+h3{
+    color: #C9A96E;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+    text-align: center;
+}
+h4{
+    font-size: 20px;
+}
+
+/*B*/
+/*HEADER*/
+/*B1*/
+/*NAV*/
+#principio{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    position: sticky;
+    top: 0px;
+    display:grid;
+    grid-template-columns: 1fr auto 1fr;
+    z-index: 10;
+}
+#principio>h1{
+    color:black;
+    font-family: "Mea Culpa", cursive;
+    font-size: 50px;
+    font-weight: 50px;
+    display: inline-block;
+    margin-left: 20px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    justify-self: center;
+}
+#principio>a{
+    list-style-type: none;
+    font-size: 30px;
+    margin-right: 30px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+.logo{
+    height: 40px;
+}
+.izquierda{
+    justify-self: start;
+    text-decoration: none;
+    padding: 0 30px;
+    margin-top: 10px;
+}
+.derecha{
+    justify-self: end;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 0 30px;
+}
+
+
+/*B2*/
+/*DIV*/
+#presentacion{
+    background-image: url("../Img/Imagenes/ChicaIntro.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 60px; 
+}
+.contenido{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 5600px;
+}
+.contenido>h2{
+    color:whitesmoke;
+    top: 30vh;
+    margin-top: 1px;
+}
+.boton{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    display: inline-block;
+    background: #C9A96E ;
+    color: white;
+    text-decoration: none;
+    margin-top: 30px;
+    padding: 16px 60px;
+    border-radius: 0;
+    cursor: pointer;
+    min-width: 220px;
+}
+/*Para que cambie cuando pase el cursor*/
+.boton:hover{
+    background: white;
+    color: #C9A96E;
+    border: 5px solid #C9A96E;
+}
+/*TERMINA EL HEADER*/
+
+/*C*/
+/*MAIN*/
+/*C1*/
+/*PRIMER SECTION*/
+#servicio{
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px 0 100px;
+}
+#servicio>div{
+    margin-left: 10vw;
+    margin-right: 10vw;
+}
+#servicio>div>div{
+    display:flex; 
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#servicio>div>div>div>p{
+    font-size: 30px;
+    text-indent: 40px;
+    text-align: justify;
+    margin-bottom: 2px;
+    margin-top: 2px;
+}
+#servicio>div>div>div>ul{
+    margin-bottom: 2px;
+    margin-top: 2px;
+}
+#servicio>div>div>div>ul>li{
+    list-style-type: none;
+    text-align: justify;
+    font-size: 30px;
+}
+
+/*C2*/
+/*SEGUNDO SECTION*/
+/*Linea dorada*/
+.linea-dorada {
+    width: 100px;
+    height: 3px;
+    background-color: #C9A96E;
+    border: none;
+    margin: 10px auto 30px;
+    opacity: 1;   
+    border-radius: 5px;  
+}
+/*Bordes*/
+.border-golden{
+    border-color: #C9A96E !important;
+}
+/*Fondo*/
+.bg-golden{
+    background-color: #C9A96E;
+}
+/*Color*/
+.text-golden{
+    color: #C9A96E !important;
+}
+/*Modificacion del borde q se genera cuando haces clic en un input, azul-->dorado*/
+.form-control:focus {
+    border-color: #C9A96E !important;
+    box-shadow: 0 0 0 0.25rem rgba(201, 169, 110, 0.25) !important;
+}
+/*Modificacion del estilo para el selector de Bootstrap*/
+.form-select:focus {
+    border-color: #C9A96E !important;
+    box-shadow: 0 0 0 0.25rem rgba(201, 169, 110, 0.25) !important;
+}
+/*Aumento del tamaño de los checkboxes*/
+.form-check-input {
+    width: 1.25em;
+    height: 1.25em;
+    margin-top: 0.15em;
+}
+/*Modificacion del estilo para el check de Bootstrap*/
+.form-check-input:hover {
+    cursor: pointer;
+    border-color: #a88d55 !important;
+    transform: scale(1.1);
+}
+/*Modificación del color del check y radio cuando están seleccionados */
+.form-check-input:checked {
+    background-color: #a88d55 !important;
+    border-color: #a88d55 !important;
+}
+/*Modificiacion del color del borde cuando se hace foco (para que no sea azul) */
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.25rem rgba(168, 141, 85, 0.25) !important;
+}
+/*Fondo de botones cuando pasa el cursor*/
+.boton-bg:hover{
+    background-color: #a88d55 !important; 
+    color: white;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+
+/*C3*/
+/*TERCER SECTION*/
+#productos{
+    margin:30px 0;
+    
+}
+#cards{
+    max-width: 1400px;
+    margin: 0 auto;
+    border: 2px solid transparent;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.imgProd{
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    
+}
+.tarjetas:hover{
+    border: 3px solid #C9A96E;
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.botonTarjetas{
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.botonTarjetas a:hover{
+    background-color: #a88d55;
+    color: white;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.botonTarjetas a:active{
+    transform: scale(0.95);
+}
+
+/*C4*/
+/*CUARTA SECTION*/
+#local{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+#local>div{
+    flex-shrink: 0; /* Evita que este bloque se encoja */
+    width: 800px;
+    height: 800px;
+    overflow: hidden;
+}
+.imagenLocal{
+    height: 800px;
+    width: 800px;
+    object-fit: cover; /*Para eviatr q la iamgen se vea estirada*/
+    border-radius: 8px;
+}
+.LocalDescripcion{
+    flex: 1;
+    margin-left: 1vw;
+    min-width: 0;
+}
+.LocalDescripcion>h3{
+    text-align: center;
+}
+.LocalDescripcion>p{
+    text-align: justify;
+    font-size: 20px;
+    line-height: 1.6;
+}
+/*Ajuste de velociadad del carousel*/
+.carousel-item {
+    transition: transform 1s ease-in-out, opacity 1s ease-in-out;
+}
+
+/*C5*/
+/*QUINTO SECTION*/
+#trabajos{
+    margin:20px 0;
+}
+#galeria{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+#galeria>img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    
+}
+
+/*C6*/
+/*SEXTO SECTION*/
+#informacion{
+    color:#C9A96E;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: left;
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px 30px;
+}
+#informacion>div>div{
+    display:flex; 
+    flex-direction: column;
+    justify-content: flex-start;
+}
+.contenidoInfo{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+/*Listas*/
+
+#informacion>div>div>ul{
+    margin-top: 5px;
+    padding-left: 0;
+}
+#informacion>div>div>ul>li{
+    list-style-type: none;
+    display:inline-block;
+    margin-bottom: 23px;
+    
+}
+#informacion>div>div>ul>li>a{
+    font-size: 30px;
+    color:#C9A96E;
+}
+
+/*Iconos*/
+#informacion>div>div>ul>li>img{
+    display: inline-block;
+    width: 40px;
+}
+
+/*Mapa*/
+#ubicacion>iframe{
+    width: 50vw;
+    height: 50vh;
+
+}
+
+
+
+/*TERMINA EL MAIN*/
+
+/*D*/
+/*ASIDE*/
+/*SECTION*/
+#Redes{
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    z-index: 11;
+}
+#Redes>ul>li{
+    list-style-type: none;
+    
+}
+#Redes>ul>li>a>img{
+    height: 4vh;
+    width: 2vw;
+}
+
+/*E*/
+/*ARTICLE*/
+/*SECTION*/
+#Opiniones{
+    background-color: black;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+#Mas>a{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#Opiniones>div>a>p{
+    color: white;
+    font-size: 30px;
+}
+#Opiniones>div>a>img{
+    height: 64px;
+    width: 64px;
+    margin-right: 10px;
+}
+#reseñas{
+    display: flex;
+    flex-direction: row;
+}
+#contenedor{
+    margin-right: 15vw;
+    overflow: hidden;
+    height: fit-content;
+}
+#Opiniones>div>img{
+    margin-left: 15vw;
+    margin-bottom: 4px;
+    height: 20vh;
+    width: 40vw;
+}
+#Opiniones>div>div>ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    animation: trasladarSlider2 60s infinite alternate;
+}
+#Opiniones>div>div>ul>li>img{
+    height: 20vh;
+    width: 40vw;
+}
+
+/*ANIMACION DE LAS IMAGENES (en sentido horzontal)*/
+@keyframes trasladarSlider2{
+    0%{
+        transform: translateX(0vw);
+    }
+    7%{
+        transform: translateX(0vw);
+    }
+    14%{
+        transform: translateX(-40vw);
+    }
+    21%{
+        transform: translateX(-40vw);
+    }
+    28%{
+        transform: translateX(-80vw);
+    }
+    35%{
+        transform: translateX(-80vw);
+    }
+    42%{
+        transform: translateX(-120vw);
+    }
+    49%{
+        transform: translateX(-120vw);
+    }
+    56%{
+        transform: translateX(-160vw);
+    }
+    63%{
+        transform: translateX(-160vw);
+    }
+    70%{
+        transform: translateX(-200vw);
+    }
+    77%{
+        transform: translateX(-200vw);
+    }
+    84%{
+        transform: translateX(-240vw);
+    }
+    100%{
+        transform: translateX(-240vw);
+    }
+}
+/*TERMINA EL ARTICLE*/
+
+/*F*/
+/*FOOTER*/
+footer{
+    background-color: whitesmoke;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: left;
+}
+/*F1*/
+/*DIV "Cointer"*/
+#Conteiner{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+#Conteiner>div>ul{
+    list-style-type: none;
+    padding: 0;
+}
+#Conteiner>div>ul>li{
+    font-size: 15px;
+    display: inline-block;
+}
+/*DIV "Contactanos" dentro de "Coteiner"*/
+#Contactanos{
+    margin: 20px;
+}
+#Contactanos>ul>li>img{
+    height: 2vh;
+    width: 1vw;
+}
+/*DIV "Horarios" dentro de "Coteiner"*/
+#Horarios{
+    font-size: 15px;
+    margin: 20px;
+}
+/*DIV "menu" dentro de "Coteiner"*/
+#menu{
+    font-size: 15px;
+    margin: 20px;
+}
+#menu>ol{
+    padding: 0;
+    list-style-type: none;
+}
+/*Termina el DIV "Coteiner"*/
+
+/*F2*/
+/*DIVs clase "Copyright"*/
+.Copyright{
+    font-size: 15px;
+    text-align: center;
+}
+.Copyright>p{
+    display: inline-block;
+}
+.Copyright>a{
+    color: gray;
+    display: inline-block;
+}
+/*TERMINA FOOTER*/

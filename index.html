@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!--Vinculo el bootstrap(CSS)-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!--Vinculo mi hoja de diseños-->
+    <link rel="stylesheet" href="./CSS/style.css">
+
+    <!--Icono de la pestaña-->
+    <link rel="icon" href="./Img/Iconos/salon_1057369.png" type="image/png" />
+    
+    <title>Revolution Salón unisex</title>
+</head>
+<body>
+    <!--La barra de arriba junto la presentacion con img-->
+    <header>
+        
+        <!--Barra de inicion con el nombre y los enlaces-->
+        <nav id="principio">
+            
+            <!--Icono del salón (link al inicio), izquiera-->
+            <div class="izquierda">
+                <a href="./index.html">
+                    <img class="logo" src="./Img/Iconos/salon_1057369.png" alt="Icono del salon que te lleva al inicio">
+                </a>
+            </div>
+            
+
+            <h1>Revolution Salón unisex</h1>
+
+            <div class="derecha">
+                <!--Links diractos a servicios y contacto, junto un carrito (para los productos)-->
+                <a href="#servicio">Servicios</a>
+                <a href="#informacion">Contacto</a>
+                <!--Falta agregar el carrito-->
+            </div>
+            
+        </nav>
+
+        <!--Presentación-->
+        <div id="presentacion">
+            <div class="contenido">
+                <h2>Cuidar de sí mismo no es un gasto, </h2>
+                <h2>es una inversión.</h2>
+                            
+                <!--El "boton" para ir directo a agendar una cita (enlace)-->
+                <a class="boton" href="#cita">Reserva tu cita</a>
+            </div>
+        </div>
+
+    </header>
+
+    
+    <main>
+        <!--Servicios y Los precios-->
+        <section id="servicio">
+            <h3>- Nuestros Servicios -</h3>
+            <div> <!--Este div lo estoy utilizando para centrar-->
+                <div id=> <!--Este div lo estoy usando para poder poner en distintas columnas todos los servicios con los precios, uno al lado del otro(columnas)-->
+                <!--Primero div de servicios-->
+                <div>
+                    <p>-Manicura-</p>
+                    <ul>
+                        <li>Semipermanente</li>
+                        <li>Esmaltado común</li>
+                    </ul>
+                    <p>-Cortes-</p>
+                    <ul>
+                        <li>Corte</li>
+                        <li>Corte+Lavado+Secado</li>    
+                        <li>Lavado Común</li>
+                        <li>Ampolla Lino</li>
+                        <li>Botox</li>
+                    </ul>
+                </div>
+                <!--Segundo div de servicios-->
+                <div>
+                    <p>-Peinados-</p>
+                    <ul>
+                        <li>Alisados sin formol</li>
+                        <li>Brushing</li>
+                        <li>Brushing+Planchita</li>
+                    </ul>
+                    <p>-Color-</p>
+                    <ul>
+                        <li>Con INOA</li>
+                        <li>Con ALFA Parf</li>
+                        <li>Con Ret. Contorno</li>
+                    </ul>
+                </div>
+                <!--Tercer div de servicios-->
+                <div>
+                    <p>-Reflejos-</p>
+                    <ul>
+                        <li>Reflejos con gorra</li>
+                        <li>Reflejos con papel</li>
+                        <li>Balayage</li>
+                        <li>Permanente+corte</li>
+                        <li>Permanente</li>
+                        <li>Aplicación de color</li>
+                    </ul>
+                </div>
+
+            </div>
+                 
+        </section>
+
+        <!--Reserva tu cita, junto un calendario-->
+        <section id="cita">
+            <h3 class="text-center">- Reserva Cita -</h3>
+            <hr class="linea-dorada">
+
+            <form id="reservaForm" class="mx-auto p-5 rounded-4 shadow-sm bg-white border border-1" style="max-width: 500px;">
+
+                <div>
+                    <!--Nombre-->
+                    <div class="row justify-content-center mb-3 form-floating">
+                        <input id="nombre" type="text" class="form-control border border-2 border-golden rounded-pill ps-4 w-100">
+                        <label for="nombre" class="form-label ps-4">Nombre</label>
+                    </div>
+
+                    <!--Apellido-->
+                    <div class="row justify-content-center mb-3 form-floating">
+                        <input id="apellido" type="text" class="form-control border border-2 border-golden rounded-pill ps-4 w-100">
+                        <label for="apellido" class="form-label ps-4">Apellido</label>
+                    </div>
+
+                    <!--Número-->
+                    <div class="row justify-content-center mb-3 form-floating">
+                        <input id="telefono" type="tel" inputmode="numeric" name="telefono" class="form-control border border-2 border-golden rounded-pill ps-4 w-100" >
+                        <label for="telefono" class="form-label ps-4">Telefono</label>
+                    </div>
+
+                    <!--Email-->
+                    <div class="row justify-content-center mb-3 form-floating">
+                        <input id="email" type="email" class="form-control border border-2 border-golden rounded-pill ps-4 w-100">
+                        <label for="email" class="form-label ps-4">Email</label>
+                    </div>
+
+
+                    <!--Selección Peluquero-->
+                    <div class="mb-3">
+                        <label for="peluquero" class="form-label fw-bold text-golden">Selecciona tu Peluquero</label>
+                        <select id="peluquero" name="peluquero" class="form-select border border-2 border-golden rounded-pill ps-4">
+                            <option selected disabled>Elige a tu profesional...</option>
+                            <option value="p1">Peluquero 1</option>
+                            <option value="p2">Peluquero 2</option>
+                            <option value="p3">Peluquero 3</option>
+                        </select>
+                    </div>
+
+                    <!--Selección de Servicios-->
+                    <div class="mb-4">
+                        <label class="form-label fw-bold text-golden">Selecciona tus Servicios</label>
+                        
+                        <div class="form-check mb-2">
+                            <input class="form-check-input border-golden" type="checkbox" id="servicio1" name="servicios" value="corte">
+                            <label class="form-check-label text-golden" for="servicio1">Corte y Peinado</label>
+                        </div>
+                        
+                        <div class="form-check mb-2">
+                            <input class="form-check-input border-golden" type="checkbox" id="servicio2" name="servicios" value="color">
+                            <label class="form-check-label text-golden" for="servicio2">Coloración</label>
+                        </div>
+
+                        <div class="form-check mb-2">
+                            <input class="form-check-input border-golden" type="checkbox" id="servicio3" name="servicios" value="nutricion">
+                            <label class="form-check-label text-golden" for="servicio3">Tratamiento Nutritivo</label>
+                        </div>
+                    </div>
+                    
+                    <!--Es su primera vez o no-->
+                    <div class="row justify-content-center mb-4 ps-2">
+                        <label for="primeraVez" class="form-label fw-bold text-golden ps-0">¿Es tu primera vez con nosotros?</label>
+                        <!--Si-->
+                        <div class="form-check">
+                            <input class="form-check-input border-golden" type="radio" id="si" name="primeraVez" value="siPrimeraVez" >
+                            <label class="form-check-label text-golden" for="si">Si, es la primera vez</label>
+                        </div>
+                        
+                        <!--No-->
+                        <div class="form-check">
+                            <input class="form-check-input border-golden" type="radio" id="no" name="primeraVez" value="noYaAtendido">
+                            <label class="form-check-label text-golden" for="no">No,ya me he atendido</label>
+                            <!--Si pone esta opccion se tendria que abrir un espacio donde pueda explicar el estado de su pelo (se debe agregar con JS)-->
+                        </div>
+                    </div>
+
+                    <!--Comentario-Estado de Pelo-->
+                    <div class="mb-3">
+                        <label for="estadoPelo" class="form-label fw-bold text-golden">Comentarios adicionales</label>
+                        <textarea class="form-control border-golden" id="estadoPelo" rows="3" placeholder="Cuéntanos sobre el estado de tu pelo..."></textarea>
+                    </div>
+
+                    <!--Botones-->
+                    <div class="d-flex justify-content-center align-items-center mt-4 gap-3">
+                        <button type="reset" class="boton-bg btn text-white rounded-pill px-4 bg-golden">Limpiar</button>
+                        <button type="submit" class="boton-bg btn text-white rounded-pill px-5 bg-golden">Reservar</button>
+                    </div>
+                    
+
+                </div>
+                
+
+                <!--Esta parte me gustaria hacerla en pasos en un futuro con JS, siguiento este modelo-->
+                
+                <!--Barra de progreso
+                    <div class="progress mb-4" style="height: 5px;">
+                        <div class="progress-bar bg-golden" style="width: 33%;"></div>
+                    </div>
+                    Se le debe agregar JS para que vaya aumentando con el progreso del usuario-->
+                
+                <!--Paso 1: Datos personales del cliente-->
+                <!--Paso 2: Datos del servicio-->
+                <!--Parte 3: Horarios disponibles q quiero enlazar con un calendario q cuente con los horarios disponibles-->
+
+                <!--Para pasar cada paso, deberia agregarle un bonton continuar
+                <div class="text-center mt-4">
+                        <button type="button" class="btn text-white rounded-pill px-5 bg-golden"> Continuar </button>
+                    </div> ///Se le debe agregar JS para que vaya la siguiente paso
+                -->
+                
+            </form>
+        </section>
+
+        <!--Productos que se venden en el local-->
+        <section id="productos">
+            <h3>- Productos -</h3>
+
+            <!--Tarjetas-->
+            <div id="cards" class="row flex-nowrap justify-content-center gap-3" >
+
+                <!--Tarjeta 1-->
+                <div class="tarjetas col-12 col-sm-6 col-md-4 col-lg-3 card bg-white p-3">
+                    
+                    <!--Imagen del producto 1-->
+                    <div class="d-flex justify-content-center align-items-center mb-3 p-5">
+                        <img class="imgProd card-img-top" src="./Img/Productos/Nutritive Mask 200ml Pink.png"  alt="Nutritive Mask 200ml Pink">
+                    </div>
+                    
+                    <div class="card-body">
+
+                        <!--Nombre del producto 1-->
+                        <h5 class="card-title text-black">Nutritive Mask 200ml Pink</h5>
+
+                        <!--Precio del producto 1-->
+                        <p class="card-text text-golden mb-3">$00,0</p>
+
+                        <!--Descripción del producto 1-->
+                        <p class="card-text text-black mb-3">Descripción breve del producto...</p>
+
+                        <!--Agregar-->
+                        <div class="botonTarjetas d-flex justify-content-center">
+                            <a class="btn d-inline-flex align-items-center text-white text-decoration-none bg-golden p-3" href="...">Agregar</a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!--Tarjeta 2-->
+                <div class="tarjetas col-12 col-sm-6 col-md-4 col-lg-3 card bg-white p-3">
+                    
+                    <!--Imagen del producto 2-->
+                    <div class="d-flex justify-content-center align-items-center mb-3 p-5">
+                        <img class="imgProd card-img-top" src="./Img/Productos/Nutritive Mask 500ml.png"  alt="Nutritive Mask 500ml Pink">
+                    </div>
+                    
+                    <div class="card-body">
+
+                        <!--Nombre del producto 2-->
+                        <h5 class="card-title text-black">Nutritive Mask 500ml Pink</h5>
+
+                        <!--Precio del producto 2-->
+                        <p class="card-text text-golden mb-3">$00,0</p>
+
+                        <!--Descripción del producto 2-->
+                        <p class="card-text text-black mb-3">Descripción breve del producto...</p>
+
+                        <!--Agregar-->
+                        <div class="botonTarjetas d-flex justify-content-center">
+                            <a class="btn d-inline-flex align-items-center text-white text-decoration-none bg-golden p-3" href="...">Agregar</a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!--Tarjeta 3-->
+                <div class="tarjetas col-12 col-sm-6 col-md-4 col-lg-3 card bg-white p-3">
+                    
+                    <!--Imagen del producto 3-->
+                    <div class="d-flex justify-content-center align-items-center mb-3 p-5">
+                        <img class="imgProd card-img-top" src="./Img/Productos/Nutritive low shampoo 250ml.png"  alt="Nutritive low shampoo 250ml">
+                    </div>
+                    
+                    <div class="card-body">
+
+                        <!--Nombre del producto 3-->
+                        <h5 class="card-title text-black">Nutritive low shampoo 250ml</h5>
+
+                        <!--Precio del producto 3-->
+                        <p class="card-text text-golden mb-3">$00,0</p>
+
+                        <!--Descripción del producto 3-->
+                        <p class="card-text text-black mb-3">Descripción breve del producto...</p>
+
+                        <!--Agregar-->
+                        <div class="botonTarjetas d-flex justify-content-center">
+                            <a class="btn d-inline-flex align-items-center text-white text-decoration-none bg-golden p-3" href="...">Agregar</a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!--Tarjeta 4-->
+                <div class="tarjetas col-12 col-sm-6 col-md-4 col-lg-3 card bg-white p-3">
+                    
+                    <!--Imagen del producto 4-->
+                    <div class="d-flex justify-content-center align-items-center mb-3 p-5">
+                        <img class="imgProd card-img-top" src="./Img/Productos/Nutritive low Shampoo 1000ml.png"  alt="Nutritive low Shampoo 1000ml">
+                    </div>
+                    
+                    <div class="card-body">
+
+                        <!--Nombre del producto 4-->
+                        <h5 class="card-title text-black">Nutritive low Shampoo 1000ml</h5>
+
+                        <!--Precio del producto 4-->
+                        <p class="card-text text-golden mb-3">$00,0</p>
+
+                        <!--Descripción del producto 4-->
+                        <p class="card-text text-black mb-3">Descripción breve del producto...</p>
+
+                        <!--Agregar-->
+                        <div class="botonTarjetas d-flex justify-content-center">
+                            <a class="btn d-inline-flex align-items-center text-white text-decoration-none bg-golden p-3" href="...">Agregar</a>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+            <!--En esta seccion quiero hacerla con flechas en los costados para que se puedan ver algunos productos, y si se va mucho para la derecha, q se vea una tarjeta q diga: "ver más", la cual lleve a otra page con más productos-->
+        </section>
+        
+        <!--Presentacion del lugar-->
+        <section id="local">
+            <div>
+                <!--Modifique un poco el carousel: 
+                Primero-Agregue que sea descanecimiento en vez de desplazamiento (carousel-fade), 
+                Segundo-Agregue data-bs-interval para ajustar el tiempo de espera entre imagenes-->
+                <div id="carouselExampleSlidesOnly" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="./Img/Imagenes/Dentro.png" class="d-block w-100 imagenLocal" alt="foto del local por dentro">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="./Img/Imagenes/Bachas.png" class="d-block w-100 imagenLocal" alt="foto de las bachas">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="./Img/Imagenes/Local.png" class="d-block w-100 imagenLocal" alt="fotot del local por fuera">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="LocalDescripcion">
+                <h3>-Nuestro Salón-</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quasi, quos hic doloremque porro ipsa accusantium, voluptatibus saepe dolor tempore consectetur laborum pariatur? Dolores ut odit repudiandae libero porro vero nisi.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti enim atque facilis ullam rerum illum quasi voluptates officiis porro, reiciendis nam distinctio nostrum aut a facere. Non nihil quae eius.</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni odit, voluptatem ducimus cum mollitia culpa alias vitae veniam laborum odio veritatis autem animi repellendus cumque explicabo corporis eligendi nobis. Corrupti?</p>
+            </div>
+        </section>
+
+        <!--Visualizacion de los trabajos-->
+        <section id="trabajos">
+
+            <h3>- Trabajos -</h3>
+
+            <div id="galeria"> <!--Esta div esta para poder posicionar las imágenes-->
+                <img src="./Img/Trabajos/Trabajo1.jpg" alt="imágen de un antes y despueés de un alizado">
+                <img src="./Img/Trabajos/Trabajo2.jpg" alt="imágen de un antes y despueés de un alizado y color">
+                <img src="./Img/Trabajos/Trabajo3.jpg" alt="imágen de un peinado">
+                <img src="./Img/Trabajos/Trabajo4.jpg" alt="imágen de un peinado">
+                <img src="./Img/Trabajos/Trabajo5.jpg" alt="imágen de un peinado">
+                <img src="./Img/Trabajos/Trabajo6.png" alt="imágen de un peinado">
+                <img src="./Img/Trabajos/Trabajo7.jpg" alt="imágen de manicura con diseños">
+                <img src="./Img/Trabajos/Trabajo8.jpeg" alt="imágen de recogido con rulos">
+                <img src="./Img/Trabajos/Trabajo9.jpeg" alt="imágen de manicura">
+            </div>
+        </section>
+
+        <!--Contacto, aqui se veran los medios por lo que se pueden contactar junto el mapa (ubicación)-->
+        <section id="informacion">
+            
+            <h3>- Contacto -</h3>
+            <div class="contenidoInfo">
+                <div id="contacto">
+                    <ul>
+                        <li><img src="./Img/Iconos/Redes Y Contactos/icons8-location-66.png" alt="Ubicación del local"></li>
+                        <li>Ubicacion del Local</li>
+                    </ul>
+                    <ul>
+                        <li><img src="./Img/Iconos/Redes Y Contactos/icons8-call-66.png" alt="Número de contacto de linea"></li>
+                        <li>44444444</li>
+                    </ul>
+                    <ul>
+                        <li><img src="./Img/Iconos/Redes Y Contactos/time_16106620.png" alt="Horarios"></li>
+                        <li>Martes a Sábados de 9 a 18hs</li>
+                    </ul>
+                    <ul>
+                        <li>
+                                <img src="./Img/Iconos/Redes Y Contactos/icons8-whatsapp-64.png" alt="Número de contacto de WhatsApp">
+                        </li>
+                        <li>1144444444</li>
+                    </ul>
+                    <ul>
+                        <li> <img src="./Img/Iconos/Redes Y Contactos/instagram_1419647.png" alt="Link para ir a Instagram"></li>
+                        <li><a href="https://www.instagram.com/">SalonIng</a></li>
+                    </ul>
+                    <ul>
+                        <li><img src="./Img/Iconos/Redes Y Contactos/facebook_1051309.png" alt="Link para ir a Facebook">
+                        </li>
+                        <li><a href="https://www.facebook.com/?locale=es_LA">SalonFacebook</a></li>
+                    </ul>
+                </div>
+
+                <div id="ubicacion">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3286.279375897553!2d-58.49042842344585!3d-34.54648115447917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb6c049b27a89%3A0xb4aff81f5c83b76b!2sDot%20Baires%20Shopping!5e0!3m2!1ses!2sar!4v1777245244879!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!--Fotantes-->
+    <aside>
+        <section id="Redes">
+            <ul>
+                <!--Instagram-->
+                <li>
+                    <a href="https://www.instagram.com/">
+                        <img src="./Img/Iconos/Redes Y Contactos/instagramColor.png" alt="Link directo a instagram">
+                    </a>
+                </li>
+                <!--Facebook-->
+                <li>
+                    <a href="https://www.facebook.com/?locale=es_LA">
+                        <img src="./Img/Iconos/Redes Y Contactos/facebookColor.png" alt="Link directo a facebook">
+                    </a>
+                </li>
+                <!--Agregar uno mas para q sea el menú de todo-->
+            </ul>
+        </section>
+    </aside>
+
+    <article>
+        <!--Opiniones de google maps-->
+        <section id="Opiniones">
+            <h3>- Reseñas de clientes -</h3>
+            <div id="Mas">
+                <a href="https://www.google.com/maps/place/REVOLUTION+Sal%C3%B3n+Unisex/@-34.6451588,-58.5924519,21z/data=!4m8!3m7!1s0x95bcc784f954e31d:0x33d1e2bbbdd9ecf6!8m2!3d-34.6451737!4d-58.5924176!9m1!1b1!16s%2Fg%2F11b6_j255r?entry=ttu&g_ep=EgoyMDI1MDQwMi4xIKXMDSoJLDEwMjExNDUzSAFQAw%3D%3D">
+                    <img src="./Img/Iconos/icon_reseñas.png" alt="Link para ver todas las reseñas">
+                    <p>Para ver mas reseñas</p>
+                </a>
+                
+            </div>
+            
+            <div id="reseñas">
+                <img src="./Img/Opiniones/Calificacion.png" alt="Puntaje 4,8 estrellas, con un total de 65 reseñas">
+                <div id="contenedor">
+                    <ul>
+                        <li><img src="./Img/Opiniones/Opinion1.png" alt="Opinión de Susana García:Excelente atención. Gracias Ramon. Tiene manos rápidas y excelente para todo tipo de corte y peinado."></li>
+                        <li><img src="./Img/Opiniones/Opinion2.png" alt="Opinión de María ines Diaz palacio:Hace ya 2 años que voy y me encanta como atienden. Me dan turno y lo cumplen. Siempre salgo muy contenta y con mi pelo hermoso. Gracias a Vero y Ramón que son los dueños y los peluqueros. Siempre hay un buen ambiente, cordial y amistoso.Pero lo principal que trabajan muy bien y siempre te vas contenta con tu pelo."></li>
+                        <li><img src="./Img/Opiniones/Opinion3.png" alt="Opinión de Al Sal:El mejor salón de belleza de Haedo.Sus dueños atienden súper bien.Para recomendar."></li>
+                        <li><img src="./Img/Opiniones/Opinion4.png" alt="Opinión de Maria Fernanda Eraso:Siempre me atienden bien, asesoran en lo que puedo o no hacerme. Salgo siempre  renovada"></li>
+                        <li><img src="./Img/Opiniones/Opinion5.png" alt="Opinión de Liliana Mangiacavalli:Excelente atención por Ramón y Verónica, personas cálidas y respetuosas,  muy  capacitados en la tarea que desempeñan con gran profesionalismo y vocación.Muy modernas y cómodas instalaciones, que exalan buen gusto."></li>
+                        <li><img src="./Img/Opiniones/Opinion6.png" alt="Opinión de Marina Andrea Lujan:Son unos genios, usan buenos productos y la tienen clara, voy hace años"></li>
+                        <li><img src="./Img/Opiniones/Opinion7.png" alt="Opinión de Rosario Benavente:No hay mejores manos para dejar tu pelo, realmente son muy profesionales y los trabajos que hacen son espectaculares"></li>
+                    </ul>
+                </div>
+            </div>
+            
+        </section>
+
+    </article>
+    
+    <!--Pie de la pagina-->
+    <footer>
+        <div id="Conteiner">
+            <div id="Contactanos">
+                <h4>CONTACTANOS</h4>
+                <ul>
+                    <li><img src="./Img/Iconos/Redes Y Contactos/locator_2901609.png" alt="Ubicación del local"></li>
+                    <li>Ubicacion del Local</li>
+                </ul>
+                <ul>
+                    <li><img src="./Img/Iconos/Redes Y Contactos/phone-call_10905278.png" alt="Número de teléfono fijo"></li>
+                    <li>444444441</li>
+                </ul>
+                <ul>
+                    <li><img src="./Img/Iconos/Redes Y Contactos/whatsapp_733641.png" alt="Número de whatsapp"></li>
+                    <li>1144444444</li>
+                </ul>
+                <ul>
+                    <li><img src="./Img/Iconos/Redes Y Contactos/email_12708761.png" alt="gmail del local"></li>
+                    <li>info@revolution.com</li>
+                </ul>
+            </div>
+            <div id="Horarios">
+                <h4>HORARIOS</h4>
+                <p>Martes a Sábados de 9 a 18hs</p>
+            </div>
+            <div id="menu">
+                <h4>MENU</h4>
+                <ol>
+                    <li><a href="#servicio">Servicios</a></li>
+                    <li><a href="#cita">Reservar cita</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#informacion">Contacto</a></li>
+                </ol>    
+            </div>
+        </div>
+
+        <div class="Copyright">
+            <p>Copyright©</p>
+            <a href="./index.html">Domain.</a>
+            <p>All Rights Reserved.</p>
+        </div>
+
+        <div class="Copyright">
+            <p>Designed by</p>
+            <a href="https://htmlcodex.com/">Cosme Aguirre</a>
+        </div>
+
+    </footer>
+
+    <!--Vinculo el bootstrap(JS)-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</body>
+</html>
